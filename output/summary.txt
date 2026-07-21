@@ -1,0 +1,9 @@
+Composite Factor Strategy -- Backtest Summary
+================================================
+Annualized Return     :  3.23%
+Annualized Volatility :  9.78%
+Sharpe Ratio          :   0.37
+Sortino Ratio         :   0.62
+Max Drawdown          : -13.53%
+Calmar Ratio          :   0.24
+Hit Rate              : 50.70%
